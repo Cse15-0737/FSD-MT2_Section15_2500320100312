@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const Product = require('../src/models/Product');
+const Product = require('../src/ecommerce/models/Product');
 
 test('requires a product name and category', async () => {
   const product = new Product({ price: 10, stock: 5 });
